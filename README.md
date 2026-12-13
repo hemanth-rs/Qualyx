@@ -1,12 +1,10 @@
-﻿:::writing{variant="document" id="63821"}
-
-<div align="center">
+ <div align="center">
 
 # QUALYX
 
 ### AI-Powered Quality Assurance & Self-Healing Testing Platform
 
-**Record â€¢ Analyze â€¢ Test â€¢ Diagnose â€¢ Improve**
+**Record · Analyze · Test · Diagnose · Improve**
 
 An intelligent testing platform that combines browser automation, source-code analysis, AI-assisted diagnosis, and self-healing capabilities to improve software quality.
 
@@ -27,6 +25,7 @@ The platform combines a browser extension, web dashboard, backend services, exec
 ## 2. Key Features
 
 ### 2.1 Browser Journey Recorder
+
 - Chrome extension built using Manifest V3.
 - Records user interactions and browser journeys.
 - Captures clicks, typing, selections, form interactions, and navigation.
@@ -34,6 +33,7 @@ The platform combines a browser extension, web dashboard, backend services, exec
 - Converts recorded interactions into automated test workflows.
 
 ### 2.2 Automated Test Generation and Execution
+
 - Generates test steps from recorded journeys.
 - Supports source-code-based test generation workflows.
 - Executes browser tests using Playwright.
@@ -42,6 +42,7 @@ The platform combines a browser extension, web dashboard, backend services, exec
 - Maintains test execution history.
 
 ### 2.3 Source Code Analysis
+
 - Import projects using ZIP uploads.
 - Import repositories through GitHub integration.
 - Analyze entire projects or individual files.
@@ -50,24 +51,28 @@ The platform combines a browser extension, web dashboard, backend services, exec
 - Provide source-code analysis insights.
 
 ### 2.4 AI-Powered Explanations
+
 - Configurable Large Language Model (LLM) integration.
 - AI-assisted explanations for detected issues.
 - Developer-friendly descriptions of potential failures.
 - Recommendations to help developers understand and resolve problems.
 
 ### 2.5 Intelligent Failure Diagnosis
+
 - Analyzes failed test executions.
 - Helps identify locator-related failures.
 - Supports diagnosis of application and frontend issues.
 - Provides explanations and supporting failure information.
 
 ### 2.6 Self-Healing and Repair Suggestions
+
 - Identifies potential broken-selector issues.
 - Suggests alternative selectors and possible repairs.
 - Supports repair proposal and validation workflows.
 - Provides repair assistance to reduce manual debugging effort.
 
 ### 2.7 Analytics and History
+
 - Dashboard for monitoring testing activities.
 - Analysis history.
 - Test execution history.
@@ -75,6 +80,7 @@ The platform combines a browser extension, web dashboard, backend services, exec
 - Persistent storage of project and testing information.
 
 ### 2.8 Authentication and GitHub Integration
+
 - User registration and login.
 - Password validation.
 - Authenticated application access.
@@ -151,59 +157,60 @@ flowchart TD
 
 ## 5. Project Structure
 
+The Qualyx repository is organized into independent modules, each responsible for a specific part of the platform.
+
 ```text
 qualyx/
-â”‚
-â”œâ”€â”€ backend/
-â”‚   â”œâ”€â”€ app/
-â”‚   â”‚   â”œâ”€â”€ api/
-â”‚   â”‚   â”œâ”€â”€ models/
-â”‚   â”‚   â”œâ”€â”€ schemas/
-â”‚   â”‚   â”œâ”€â”€ services/
-â”‚   â”‚   â””â”€â”€ ingestion/
-â”‚   â”œâ”€â”€ alembic/
-â”‚   â”œâ”€â”€ tests/
-â”‚   â””â”€â”€ requirements.txt
-â”‚
-â”œâ”€â”€ dashboard/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”‚   â”œâ”€â”€ components/
-â”‚   â”‚   â”œâ”€â”€ pages/
-â”‚   â”‚   â””â”€â”€ lib/
-â”‚   â””â”€â”€ package.json
-â”‚
-â”œâ”€â”€ demo-app/
-â”‚   â”œâ”€â”€ src/
-â”‚   â””â”€â”€ package.json
-â”‚
-â”œâ”€â”€ execution-engine/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ tests/
-â”‚   â””â”€â”€ package.json
-â”‚
-â”œâ”€â”€ intelligence/
-â”‚   â”œâ”€â”€ diagnosis/
-â”‚   â”œâ”€â”€ healing/
-â”‚   â”œâ”€â”€ test_generation/
-â”‚   â””â”€â”€ tests/
-â”‚
-â”œâ”€â”€ recorder/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ tests/
-â”‚   â””â”€â”€ manifest.json
-â”‚
-â”œâ”€â”€ infra/
-â”‚   â””â”€â”€ docker/
-â”‚
-â”œâ”€â”€ samples/
-â”œâ”€â”€ shared/
-â”œâ”€â”€ tools/
-â”œâ”€â”€ docs/
-â”‚
-â”œâ”€â”€ docker-compose.yml
-â”œâ”€â”€ docker-compose.release2.yml
-â”œâ”€â”€ CHANGELOG.md
-â””â”€â”€ README.md
+├── backend/
+│   ├── app/
+│   │   ├── api/
+│   │   ├── models/
+│   │   ├── schemas/
+│   │   ├── services/
+│   │   └── ingestion/
+│   ├── alembic/
+│   ├── tests/
+│   └── requirements.txt
+│
+├── dashboard/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   └── lib/
+│   └── package.json
+│
+├── demo-app/
+│   ├── src/
+│   └── package.json
+│
+├── execution-engine/
+│   ├── src/
+│   ├── tests/
+│   └── package.json
+│
+├── intelligence/
+│   ├── diagnosis/
+│   ├── healing/
+│   ├── test_generation/
+│   └── tests/
+│
+├── recorder/
+│   ├── src/
+│   ├── tests/
+│   └── manifest.json
+│
+├── infra/
+│   └── docker/
+│
+├── samples/
+├── shared/
+├── tools/
+├── docs/
+│
+├── docker-compose.yml
+├── docker-compose.release2.yml
+├── CHANGELOG.md
+└── README.md
 ```
 
 ---
@@ -224,11 +231,9 @@ Ensure the following tools are installed:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd qualyx
+git clone https://github.com/hemanthsom07-sketch/Qualyx.git
+cd Qualyx
 ```
-
-Replace `YOUR_REPOSITORY_URL` with the actual GitHub repository URL.
 
 ### Step 2: Configure Environment Variables
 
@@ -407,5 +412,3 @@ By bringing browser automation, source-code analysis, AI-assisted diagnosis, and
 *An AI-powered approach to modern software quality assurance.*
 
 </div>
-
-:::
